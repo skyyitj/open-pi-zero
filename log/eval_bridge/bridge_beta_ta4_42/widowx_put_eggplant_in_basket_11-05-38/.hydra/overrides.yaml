@@ -1,0 +1,13 @@
+- device=cuda:0
+- seed=42
+- n_eval_episode=240
+- n_video=240
+- env.task=widowx_put_eggplant_in_basket
+- lora=True
+- quantize=True
+- horizon_steps=4
+- act_steps=4
+- use_bf16=False
+- use_torch_compile=True
+- name=bridge_beta
+- checkpoint_path=/data1/open-pi-zero/results/test/checkpoint/step832.pt

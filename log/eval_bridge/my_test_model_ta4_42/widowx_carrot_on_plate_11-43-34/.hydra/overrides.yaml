@@ -1,0 +1,13 @@
+- device=cuda:0
+- seed=42
+- n_eval_episode=10
+- n_video=10
+- env.task=widowx_carrot_on_plate
+- lora=True
+- quantize=True
+- horizon_steps=4
+- act_steps=4
+- use_bf16=False
+- use_torch_compile=False
+- name=my_test_model
+- checkpoint_path=/data1/open-pi-zero/results/test/checkpoint/step832.pt
